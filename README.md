@@ -1,2 +1,9 @@
-# Blog_file_2025HT
-Basic C# program to open, write, present, edit, and delete blogs to txt files
+# Study Planner CLI
+
+Ett C#/.NET-konsolprogram som låter användaren skapa, läsa, uppdatera och radera anteckningar (full CRUD).
+Funktioner:
+- Skapa anteckningar med titel, text och datum
+- Spara data till fil
+- Söka i anteckningar
+- Redigera och radera rader i filen
+- Menybaserat gränssnitt
